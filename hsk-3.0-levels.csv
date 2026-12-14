@@ -1,0 +1,8 @@
+level,band,written_items,listening_items,reading_items,writing_items,new_words,cumulative_words,new_characters,cumulative_characters
+1,Elementary,40,20,20,0,300,300,246,246
+2,Elementary,60,25,25,10,200,500,125,371
+3,Elementary,70,30,30,10,500,1000,284,655
+4,Intermediate,70,32,32,6,1000,2000,441,1096
+5,Intermediate,72,35,35,2,1600,3600,431,1527
+6,Intermediate,82,40,40,2,1800,5400,413,1940
+7-9,Advanced,91,40,40,2,5600,11000,1148,3088
